@@ -1,0 +1,4 @@
+/* Minimal reset — the app supplies all its own styling via its <style> block. */
+* { margin: 0; padding: 0; }
+html, body, #root { height: 100%; }
+body { background: #fff; }

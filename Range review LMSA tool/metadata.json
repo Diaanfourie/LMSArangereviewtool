@@ -1,0 +1,6 @@
+{
+  "name": "Retail Range-Review Tool",
+  "description": "An interactive range-review tool for retail product lines, supporting XLSX and CSV upload, data preview, and visual charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
